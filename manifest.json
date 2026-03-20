@@ -1,6 +1,6 @@
 {
-  "name": "My Notes",
-  "short_name": "MyNotes",
+  "name": "Student Evaluation",
+  "short_name": "Student Evaluation",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffe4f2",
